@@ -496,30 +496,8 @@
     "website": "https://www.onetam.org/volunteer"
   },
   {
-    "id": "opp-033",
-    "title": "Coastal Cleanup Day \u2014 MLK Regional Shoreline",
-    "org": "Save the Bay",
-    "tags": [
-      "cleanup",
-      "water"
-    ],
-    "commitment": "one-time",
-    "days": "weekends",
-    "city": "Oakland",
-    "state": "CA",
-    "zip": "94605",
-    "lat": 37.7617,
-    "lng": -122.1558,
-    "duration": "3 hrs",
-    "description": "Join Save The Bay and thousands of volunteers statewide for California's Coastal Cleanup Day, removing trash from the shoreline at MLK Regional Shoreline in Oakland.",
-    "fullDescription": "Coastal Cleanup Day is California's largest volunteer event, bringing tens of thousands of people to shorelines statewide on a single September morning. Save The Bay hosts a cleanup at Martin Luther King Jr. Regional Shoreline in Oakland, where volunteers comb the marsh edges and trails for trash and plastic debris before it can wash into the Bay. Certified project leaders provide gloves, bags, and safety instruction; the event is family-friendly, though volunteers under 13 must be accompanied by a parent.",
-    "nextSteps": "Register at savesfbay.org/event/coastal-cleanup-day-at-mlk-regional-shoreline-oakland-1oapyaq/. Event runs 9am\u2013noon on Saturday, September 19, 2026.",
-    "website": "https://savesfbay.org/event/coastal-cleanup-day-at-mlk-regional-shoreline-oakland-1oapyaq/",
-    "eventDate": "September 19, 2026"
-  },
-  {
-    "id": "opp-034",
-    "title": "Habitat Restoration at Eden Landing",
+    "id": "opp-045",
+    "title": "Planting at Eden Landing",
     "org": "Save the Bay",
     "tags": [
       "habitat",
@@ -533,11 +511,55 @@
     "lat": 37.629,
     "lng": -122.1176,
     "duration": "3 hrs",
-    "description": "Help restore former industrial salt ponds into tidal marsh habitat at Eden Landing Ecological Reserve in Hayward, removing invasive mustard alongside Save The Bay's restoration team.",
-    "fullDescription": "Eden Landing Ecological Reserve is part of the South Bay Salt Pond Restoration Project, the largest tidal wetland restoration effort on the West Coast. Save The Bay volunteers help convert former commercial salt ponds back into functioning marsh by removing invasive mustard and other weeds and planting native marsh vegetation that will support shorebirds, fish, and endangered species like the salt marsh harvest mouse. Certified project leaders lead the workday and provide all tools, gloves, and safety training; no experience necessary.",
-    "nextSteps": "Register at savesfbay.org/event/habitat-restoration-at-eden-landing-hayward-1jxwyay/. Event runs 9am\u2013noon on Saturday, October 3, 2026.",
-    "website": "https://savesfbay.org/event/habitat-restoration-at-eden-landing-hayward-1jxwyay/",
-    "eventDate": "October 3, 2026"
+    "description": "Plant native species like California poppy and sticky monkeyflower at Eden Landing Ecological Reserve, converting fields of invasive mustard and thistle into salt marsh habitat.",
+    "fullDescription": "Eden Landing Ecological Reserve is part of the South Bay Salt Pond Restoration Project, the largest tidal wetland restoration effort on the West Coast. This one-time planting day asks volunteers to put natives such as California poppy, sticky monkeyflower, and marsh gumplant into the ground and spread mulch around new plantings, continuing the conversion of former salt ponds into salt marsh. The route covers a gravel trail and a sloped dirt planting area, so volunteers should expect some bending and kneeling. Save The Bay provides gloves, hand picks, foam kneepads, shovels, and other tools \u2014 just bring weather-appropriate clothing, a water bottle, and a snack. A porta-potty is onsite.",
+    "nextSteps": "Register at savesfbay.org/event/planting-at-eden-landing-gqaxyau/. Event runs 9am\u2013noon on Saturday, January 9, 2027.",
+    "website": "https://savesfbay.org/event/planting-at-eden-landing-gqaxyau/",
+    "eventDate": "January 9, 2027"
+  },
+  {
+    "id": "opp-046",
+    "title": "Celebrate MLK Jr. on the Shoreline",
+    "org": "Save the Bay",
+    "tags": [
+      "habitat",
+      "water"
+    ],
+    "commitment": "one-time",
+    "days": "weekends",
+    "city": "Oakland",
+    "state": "CA",
+    "zip": "94605",
+    "lat": 37.7617,
+    "lng": -122.1558,
+    "duration": "3 hrs",
+    "description": "Honor Dr. Martin Luther King Jr. by planting native species along the Bay Trail at MLK Jr. Regional Shoreline, converting weedy fields into resilient shoreline habitat.",
+    "fullDescription": "This one-time service day at Martin Luther King Jr. Regional Shoreline invites volunteers to restore vulnerable fields overrun by invasive mustard and thistle into shoreline habitat filled with native plants, including California poppy, sticky monkeyflower, and marsh gumplant. Volunteers plant along the paved Bay Trail and a sloped dirt planting area near Save The Bay's native plant nursery. Work may involve bending, crouching, and walking on uneven ground. Save The Bay provides gloves, hand picks, foam kneepads, shovels, and other tools; bring a water bottle, a snack, and weather-appropriate clothing. A flush toilet is available onsite.",
+    "nextSteps": "Register at savesfbay.org/event/celebrate-mlk-jr-on-the-shoreline-gqdlyae/. Event runs 9am\u2013noon on Saturday, January 16, 2027.",
+    "website": "https://savesfbay.org/event/celebrate-mlk-jr-on-the-shoreline-gqdlyae/",
+    "eventDate": "January 16, 2027"
+  },
+  {
+    "id": "opp-047",
+    "title": "SFBWS x Save the Bay Planting Day",
+    "org": "Save the Bay",
+    "tags": [
+      "habitat",
+      "water"
+    ],
+    "commitment": "one-time",
+    "days": "weekends",
+    "city": "Menlo Park",
+    "state": "CA",
+    "zip": "94025",
+    "lat": 37.4920284,
+    "lng": -122.1728297,
+    "duration": "3 hrs",
+    "description": "Join Save The Bay and SF Bay Wildlife Society to plant natives at the Ravenswood All American Canal Levee near Bedwell Bayfront Park, a site breached by flooding in 2023.",
+    "fullDescription": "In December 2023, the Ravenswood All American Canal Levee breached, flooding a former industrial salt pond near Bedwell Bayfront Park. This joint planting day with SF Bay Wildlife Society asks volunteers to get as many natives into the ground as possible before invasive plants take hold, creating wildlife habitat and nature-based protection against sea level rise. The site is about a mile walk along a dirt trail on the levee; volunteers may also spot King Tides on the bay during the visit. Gloves, hand picks, foam kneepads, and tools are provided \u2014 bring weather-appropriate clothing, a water bottle, and a snack. A porta-potty is onsite; a flush toilet is available at a nearby parking lot.",
+    "nextSteps": "Add the event to your calendar and watch for registration details at savesfbay.org/event/sfbws-x-save-the-bay-planting-day-hlvnyau/. Event runs 10am\u20131pm on Saturday, January 30, 2027.",
+    "website": "https://savesfbay.org/event/sfbws-x-save-the-bay-planting-day-hlvnyau/",
+    "eventDate": "January 30, 2027"
   },
   {
     "id": "opp-035",
